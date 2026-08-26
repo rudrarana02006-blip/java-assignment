@@ -1,19 +1,8 @@
 import java.util.Arrays;
 import java.util.List;
-import java.util.function.Function;
 
-/**
- * Task 6: Method Reference using a static method to find the square of a number.
- *
- * Demonstrates:
- *  - Defining a static method
- *  - Using a method reference (ClassName::staticMethod) instead of a lambda
- */
 public class Task6_MethodReference {
 
-    /**
-     * Static method that computes the square of a number.
-     */
     public static int square(int n) {
         return n * n;
     }
@@ -29,7 +18,7 @@ public class Task6_MethodReference {
 
         System.out.println("\nUsing Method Reference (Task6_MethodReference::square):");
         numbers.stream()
-               .map(Task6_MethodReference::square)   // <-- method reference
+               .map(Task6_MethodReference::square)
                .forEach(sq -> System.out.print(sq + " "));
         System.out.println();
     }

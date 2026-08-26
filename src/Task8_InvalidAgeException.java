@@ -1,24 +1,11 @@
-/**
- * Task 8: Custom Exception - InvalidAgeException.
- *
- * Defines a custom checked exception that is thrown when a user's age is less than 18.
- * Demonstrates its use in a method that validates age.
- */
-
-// ── Custom Exception Class ────────────────────────────────────────────────────
 class InvalidAgeException extends Exception {
     public InvalidAgeException(String message) {
         super(message);
     }
 }
 
-// ── Main Demo Class ───────────────────────────────────────────────────────────
 public class Task8_InvalidAgeException {
 
-    /**
-     * Validates the age of a user.
-     * Throws InvalidAgeException if age < 18.
-     */
     static void validateAge(int age) throws InvalidAgeException {
         if (age < 18) {
             throw new InvalidAgeException("Access denied! Age " + age + " is less than 18.");

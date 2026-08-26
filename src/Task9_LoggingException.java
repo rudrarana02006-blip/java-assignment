@@ -4,42 +4,24 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 import java.util.logging.SimpleFormatter;
 
-/**
- * Task 9: Custom InvalidAgeException with java.util.logging.
- *
- * Handles the exception and logs the error to a file (age_errors.log)
- * using java.util.logging.
- */
-
-// ── Custom Exception Class ────────────────────────────────────────────────────
 class InvalidAgeExceptionLogged extends Exception {
     public InvalidAgeExceptionLogged(String message) {
         super(message);
     }
 }
 
-// ── Main Demo Class ───────────────────────────────────────────────────────────
 public class Task9_LoggingException {
 
-    // Logger instance for this class
     private static final Logger logger = Logger.getLogger(Task9_LoggingException.class.getName());
 
-    /**
-     * Sets up a FileHandler so log messages are written to 'age_errors.log'.
-     */
     static void setupLogger() throws IOException {
-        // Remove default console handler for cleaner output
         logger.setUseParentHandlers(false);
-
         FileHandler fileHandler = new FileHandler("age_errors.log", true);
         fileHandler.setFormatter(new SimpleFormatter());
         logger.addHandler(fileHandler);
         logger.setLevel(Level.ALL);
     }
 
-    /**
-     * Validates the age; throws InvalidAgeExceptionLogged if age < 18.
-     */
     static void validateAge(int age) throws InvalidAgeExceptionLogged {
         if (age < 18) {
             throw new InvalidAgeExceptionLogged("Invalid age: " + age + " (must be >= 18)");
@@ -66,7 +48,6 @@ public class Task9_LoggingException {
                 validateAge(age);
             } catch (InvalidAgeExceptionLogged e) {
                 System.out.println("Exception: " + e.getMessage());
-                // Log the error to the file
                 logger.log(Level.SEVERE, "InvalidAgeException caught: " + e.getMessage(), e);
             }
         }

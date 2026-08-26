@@ -1,27 +1,7 @@
-/**
- * Task 10: Demonstrates 'throw' and 'throws' keywords.
- *
- * Calculates the factorial of a number.
- * Throws an IllegalArgumentException (using 'throw') if the input is negative.
- * The method declares the exception using 'throws'.
- *
- * Key Concepts:
- *   throw  - used inside a method body to actually throw an exception
- *   throws - used in a method signature to declare which exceptions it may throw
- */
 public class Task10_FactorialThrowThrows {
 
-    /**
-     * Computes the factorial of n.
-     * Uses 'throws' in the signature and 'throw' in the body.
-     *
-     * @param n input number (must be >= 0)
-     * @return factorial of n
-     * @throws IllegalArgumentException if n is negative
-     */
     static long factorial(int n) throws IllegalArgumentException {
         if (n < 0) {
-            // 'throw' raises the exception immediately
             throw new IllegalArgumentException(
                     "Factorial is not defined for negative numbers. Received: " + n);
         }

@@ -1,9 +1,5 @@
 package shapes;
 
-/**
- * Circle class implementing the Shape interface.
- * Provides concrete implementations of area() and perimeter().
- */
 public class Circle implements Shape {
     private double radius;
 

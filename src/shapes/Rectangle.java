@@ -1,9 +1,5 @@
 package shapes;
 
-/**
- * Rectangle class implementing the Shape interface.
- * Provides concrete implementations of area() and perimeter().
- */
 public class Rectangle implements Shape {
     private double length;
     private double width;

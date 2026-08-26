@@ -2,10 +2,6 @@ import shapes.Circle;
 import shapes.Rectangle;
 import shapes.Shape;
 
-/**
- * Task 2: Demonstrates the 'shapes' package.
- * Uses the Shape interface with Circle and Rectangle implementations.
- */
 public class Task2_ShapesDemo {
     public static void main(String[] args) {
         System.out.println("=== Task 2: Shapes Package Demo ===\n");

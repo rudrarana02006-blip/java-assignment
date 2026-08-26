@@ -1,12 +1,5 @@
-/**
- * Task 4: Functional Interface and Lambda Expressions.
- *
- * Defines a functional interface Calculator with a single abstract method compute().
- * Provides lambda implementations for addition, subtraction, and multiplication.
- */
 public class Task4_CalculatorLambda {
 
-    // Functional Interface
     @FunctionalInterface
     interface Calculator {
         int compute(int a, int b);
@@ -17,13 +10,8 @@ public class Task4_CalculatorLambda {
 
         int x = 20, y = 5;
 
-        // Lambda for Addition
         Calculator addition = (a, b) -> a + b;
-
-        // Lambda for Subtraction
         Calculator subtraction = (a, b) -> a - b;
-
-        // Lambda for Multiplication
         Calculator multiplication = (a, b) -> a * b;
 
         System.out.println("x = " + x + ", y = " + y);

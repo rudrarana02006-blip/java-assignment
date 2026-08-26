@@ -1,15 +1,10 @@
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Task 3: Demonstrates importing from java.util.
- * Uses ArrayList to store and display a list of integers.
- */
 public class Task3_ArrayListDemo {
     public static void main(String[] args) {
         System.out.println("=== Task 3: java.util.ArrayList Demo ===\n");
 
-        // Create and populate an ArrayList of integers
         List<Integer> numbers = new ArrayList<>();
         numbers.add(10);
         numbers.add(45);

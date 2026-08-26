@@ -1,9 +1,5 @@
 import utilities.MathUtils;
 
-/**
- * Task 1: Demonstrates the use of the 'utilities' package and MathUtils class.
- * Creates an instance of MathUtils and calls the add() method.
- */
 public class Task1_MathUtilsDemo {
     public static void main(String[] args) {
         MathUtils math = new MathUtils();
